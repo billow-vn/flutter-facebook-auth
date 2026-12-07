@@ -17,11 +17,11 @@
   "dependencies": {
     "Flutter": [],
     "FBSDKLoginKit": [
-      "18.0.2"
+      "19.0.1"
     ]
   },
   "platforms": {
-    "ios": "11.0"
+    "ios": "15.0"
   },
   "pod_target_xcconfig": {
     "DEFINES_MODULE": "YES",
