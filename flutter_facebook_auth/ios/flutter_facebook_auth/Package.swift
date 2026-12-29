@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
   name: "flutter_facebook_auth",
   platforms: [
-    .iOS(.v13)
+    .iOS(.v15)
   ],
   products: [
     .library(name: "flutter-facebook-auth", targets: ["flutter_facebook_auth"])
